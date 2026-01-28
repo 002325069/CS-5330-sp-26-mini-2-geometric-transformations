@@ -1,0 +1,8 @@
+# Default: at least one of these must review
+* @org/team-core
+
+# CI changes must be reviewed by DevOps / maintainer(s)
+.github/workflows/* @org/devops
+
+# Infra / deploy scripts
+infra/** @org/devops
